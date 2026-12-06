@@ -1,0 +1,231 @@
+--- originale.py	2026-09-28 21:11:04.937284620 +0200
++++ prova_finale_llm_finale.py	2026-09-28 21:12:33.508471375 +0200
+@@ -30,6 +30,8 @@
+ EMBEDDING_MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
+ BATCH_SIZE = 32
+ TOP_K_RETRIEVAL = 8
++TOP_K_PER_DOC_THEME = 4   # chunk recuperati per ciascun documento, per ogni tema
++NOT_RELEVANT = "NON_PERTINENTE"
+ MAX_TOKENS = 4096
+ MAX_CONTEXT_CHARS = 60_000
+ DEVICE_MAP = "auto"
+@@ -68,8 +70,13 @@
+     key_insights: List[str] = Field(default_factory=list)
+     recorded_dates: List[str] = Field(default_factory=list)
+     detected_entities: List[str] = Field(default_factory=list)
+-    detected_amounts: List[str] = Field(default_factory=list)
+-    critical_issues: List[str] = Field(default_factory=list)
++    detected_amounts: List[str] = Field(
++        default_factory=list,
++        description="Importi e percentuali CON il loro significato, es. 'EBITDA Q2 2026: 1,58 mln €'")
++    critical_issues: List[str] = Field(
++        default_factory=list,
++        description="Non conformità normative, scadenze a rischio, incongruenze numeriche, "
++                    "decisioni senza seguito, rischi citati di passaggio ma rilevanti")
+     recommendation: str = Field(default="")
+ 
+ 
+@@ -306,7 +313,7 @@
+         self.total_chunks = 0
+ 
+     def add_chunks(self, chunks: List[DocumentChunk], embeddings: np.ndarray):
+-        if chunks is None:
++        if not chunks:
+             return
+ 
+         if len(chunks) != len(embeddings):
+@@ -361,47 +368,58 @@
+                 )
+         return documents
+ 
+-    def summarize_theme(self,llm, embedding_manager: EmbeddingManager, theme_query: str, top_k: int = TOP_K_RETRIEVAL) -> Dict[str, str]:
++    def summarize_theme(self, llm, embedding_manager: EmbeddingManager, theme_query: str,
++                        file_names: List[str], top_k_per_doc: int = TOP_K_PER_DOC_THEME) -> Dict[str, str]:
+         """
+-        Recupera i chunk più rilevanti per un determinato tema su tutti i documenti e li sintetizza per ciascun file.
++        Recupera i chunk più rilevanti per il tema DOCUMENTO PER DOCUMENTO (filtro su file_name),
++        così nessun file resta escluso perché altri occupano tutti i posti del top-k globale.
++        I documenti non pertinenti al tema vengono scartati dal modello.
+         """
+         query_embedding = embedding_manager.encode_text([theme_query])[0]
+-        results = self.search(query_embedding, top_k=top_k)
+-
+-        by_file: Dict[str, List[str]] = {}
+-        for doc in results:
+-            by_file.setdefault(doc.metadata.get("file_name", "doc"), []).append(doc.page_content)
+ 
+         summaries = {}
+-        for fname, texts in by_file.items():
+-            combined_text = "\n\n".join(texts)
++        for fname in file_names:
++            results = self.search(query_embedding, file_name=fname, top_k=top_k_per_doc)
++            if not results:
++                continue
++            combined_text = "\n\n".join(doc.page_content for doc in results)
+             response = llm.chat_model.invoke([
+                 HumanMessage(content=(
+                     f"Riassumi in 3-5 frasi i punti chiave relativi al tema '{theme_query}' "
+-                    f"nel seguente testo: \n\n{combined_text}"
++                    f"nel seguente testo tratto dal documento '{fname}', riportando numeri e date esatti. "
++                    f"Se il testo non contiene nulla di pertinente al tema rispondi solo: {NOT_RELEVANT}"
++                    f"\n\n{combined_text}"
+                 ))
+             ])
+-            summaries[fname] = response.content
++            if NOT_RELEVANT not in response.content:
++                summaries[fname] = response.content
+         return summaries
+ 
+-    def build_thematic_report(self, llm, embedding_manager: EmbeddingManager, report_path: Path) -> None:
+-        """Genera il report una sezione alla volta e la aggiunge al file appena è pronta."""
++    def build_thematic_report(self, llm, embedding_manager: EmbeddingManager, report_path: Path,
++                              file_names: List[str]) -> Dict[str, List[str]]:
++        """Genera il report una sezione alla volta e la aggiunge al file appena è pronta.
++        Restituisce, per ogni tema, i documenti inclusi (serve alla valutazione della copertura)."""
+         report_path.write_text("", encoding="utf-8")  # svuoto il file di una run precedente
++        coverage: Dict[str, List[str]] = {}
+ 
+         for i, (theme_key, theme_query) in enumerate(THEMES.items()):
+             title = theme_key.replace("_", " ").title()
+             print(f"      - Tema: {title} ...")
+             try:
+-                summaries = self.summarize_theme(llm, embedding_manager, theme_query)
++                summaries = self.summarize_theme(llm, embedding_manager, theme_query, file_names)
+                 memo = self.build_final_memo(llm, theme_query, summaries)
++                coverage[title] = list(summaries.keys())
+             except Exception as e:
+                 memo = f"_Sezione non generata: {type(e).__name__}: {e}_"
++                coverage[title] = []
++            print(f"        documenti inclusi: {len(coverage[title])}/{len(file_names)}")
+ 
+             section = f"# {title}\n\n{memo}"
+             separator = "\n\n---\n\n" if i > 0 else ""
+             with report_path.open("a", encoding="utf-8") as f:
+                 f.write(separator + section)
+             print(section)
++        return coverage
+ 
+     def build_final_memo(self,llm , query: str, summaries: Dict[str, str]) -> str:
+         if not summaries:
+@@ -464,6 +482,46 @@
+             ]
+         )
+         self._chain = prompt | llm.chat_model | self._parser
++        self._llm = llm
++
++    # ---------- verifica incrociata ----------
++    def cross_check(self, results: List[DocumentAnalysis]) -> List[Dict[str, Any]]:
++        """
++        Le anomalie più rilevanti (numeri che non coincidono tra documenti, scadenze
++        normative contro lo stato reale, delibere mai riprese) si vedono solo confrontando
++        i documenti tra loro: l'analisi del singolo file non può trovarle.
++        Qui il modello riceve le analisi strutturate di TUTTI i documenti insieme.
++        """
++        material = "\n\n".join(
++            f"===== {r.file_name} (categoria: {r.category}) =====\n"
++            f"Riassunto: {r.summary}\n"
++            f"Insight: {'; '.join(r.key_insights)}\n"
++            f"Date: {'; '.join(r.detected_dates)}\n"
++            f"Importi: {'; '.join(r.detected_amounts)}\n"
++            f"Criticità: {'; '.join(r.critical_issues)}"
++            for r in results
++        )
++        response = self._llm.chat_model.invoke([
++            SystemMessage(content=(
++                "Sei un internal auditor. Rispondi ESCLUSIVAMENTE con un array JSON valido di oggetti "
++                "con chiavi: type, description, documents (lista di nomi file), evidence, severity "
++                "(alta|media|bassa). Se non trovi nulla restituisci []."
++            )),
++            HumanMessage(content=(
++                "Confronta tra loro le analisi dei documenti aziendali e individua:\n"
++                "1. incongruenze numeriche: stesso indicatore con valori diversi in documenti diversi, "
++                "o calcoli che non tornano;\n"
++                "2. non conformità: obblighi o scadenze normative/contrattuali confrontati con lo stato "
++                "di avanzamento riportato altrove;\n"
++                "3. delibere o azioni assegnate in un documento e mai riprese nei documenti successivi;\n"
++                "4. rischi rilevanti citati solo di sfuggita.\n"
++                "Riporta solo ciò che è supportato dal materiale.\n\n" + material
++            )),
++        ])
++        findings = JsonOutputParser().parse(response.content)
++        if not isinstance(findings, list):
++            raise ValueError(f"output della verifica incrociata non è una lista: {findings!r}")
++        return findings
+ 
+     # ---------- supporto ----------
+     def _invoke_and_validate(self, file_name: str, context: str) -> _LLMAnalysisSchema:
+@@ -557,11 +615,6 @@
+             if p.is_file() and p.suffix.lower() in SUPPORTED_EXTENSIONS
+         ]
+ 
+-        for path in file_paths:
+-            if not path.is_file():
+-                print(f"      - File non valido ignorato: {path.name}")
+-                continue
+-
+         print("\nEstrazione, chunking e indicizzazione in ChromaDB...")
+         original_documents = []
+         for file_path in file_paths:
+@@ -576,26 +629,6 @@
+             self._archive.add_chunks(chunks, embeddings)
+             print(f"      - {file_path.name}: {len(chunks)} chunk indicizzati")
+ 
+-        print("\nAnalisi dei documenti in corso (Retrieval Semantico + LLM Locale)...")
+-        results = []
+-        for document in original_documents:
+-            file_name = document.metadata["file_name"]
+-            format = document.metadata["format"]
+-            print(f"      - Analisi di: {file_name} ...")
+-            results.append(self._analyzer.analyze(file_name, format))
+-
+-        print("\n--- Riepilogo ---")
+-        for res in results:
+-            print(f"  - {res.file_name:35s} -> {res.category:28s} (conf. {res.category_confidence})")
+-
+-        print("\nGenerazione del report tematico trasversale...")
+-        thematic_report = self._archive.build_thematic_report(
+-            self._llm,
+-            self._embedding_manager
+-        )
+-        print("\n--- Report Tematico ---")
+-        print(thematic_report)
+-
+         OUTPUT_FOLDER.mkdir(parents=True, exist_ok=True)
+         json_path = OUTPUT_FOLDER / "analysis_results.json"
+         report_path = OUTPUT_FOLDER / "thematic_report.md"
+@@ -623,14 +656,34 @@
+         for res in results:
+             print(f"  - {res.file_name:35s} -> {res.category:28s} (conf. {res.category_confidence})")
+ 
++        print("\nVerifica incrociata tra documenti...")
++        cross_path = OUTPUT_FOLDER / "cross_document_findings.json"
++        try:
++            findings = self._analyzer.cross_check(results)
++        except Exception as e:
++            print(f"! Verifica incrociata non riuscita: {type(e).__name__}: {e}")
++            findings = []
++        cross_path.write_text(json.dumps(findings, ensure_ascii=False, indent=2), encoding="utf-8")
++        for f in findings:
++            print(f"      - [{f.get('severity')}] {f.get('type')}: {f.get('description')}")
++        print(f"Anomalie trasversali salvate in: {cross_path}")
++
+         print("\nGenerazione del report tematico trasversale...")
++        file_names = [d.metadata["file_name"] for d in original_documents]
++        coverage: Dict[str, List[str]] = {}
+         try:
+-            self._archive.build_thematic_report(self._llm, self._embedding_manager, report_path)
++            coverage = self._archive.build_thematic_report(
++                self._llm, self._embedding_manager, report_path, file_names
++            )
+             print(f"\nReport tematico salvato in: {report_path}")
+         except Exception as e:
+             # Le sezioni già scritte restano nel file
+             print(f"\n! Report tematico interrotto: {type(e).__name__}: {e}")
+             print(f"  Sezioni completate disponibili in: {report_path}")
++        # Documenti inclusi in ogni tema: usato da evaluate.py per misurare la copertura
++        (OUTPUT_FOLDER / "theme_coverage.json").write_text(
++            json.dumps(coverage, ensure_ascii=False, indent=2), encoding="utf-8"
++        )
+ 
+         return results
+ 

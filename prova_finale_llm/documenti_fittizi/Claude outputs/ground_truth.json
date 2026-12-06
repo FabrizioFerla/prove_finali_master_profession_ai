@@ -1,0 +1,55 @@
+{
+  "_istruzioni": "Copia qui la chiave di valutazione generata insieme ai documenti. Le chiavi di 'documents' devono coincidere con i nomi dei file. Il campo 'expected_themes' è opzionale.",
+  "documents": {
+    "Audit_Interno_Compliance_2026.pdf": {
+      "category": "Compliance",
+      "expected_insights": ["<insight atteso 1>", "<insight atteso 2>"]
+    },
+    "Circolare_Regolatoria_AML_2026.pdf": {
+      "category": "Compliance",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Email_CFO_Scostamento_Budget.eml": {
+      "category": "Performance Finanziaria",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Email_Compliance_Scadenza_AML.eml": {
+      "category": "Compliance",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Email_Thread_Cliente_Reclamo.eml": {
+      "category": "Relazioni con i clienti",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Piano_Strategico_2026-2028.pdf": {
+      "category": "Strategia Aziendale",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Policy_Protezione_Dati_GDPR_v3.docx": {
+      "category": "Compliance",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Report_Finanziario_Q2_2026.pdf": {
+      "category": "Performance Finanziaria",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Verbale_CdA_2026-07-15.docx": {
+      "category": "Governance",
+      "expected_insights": ["<insight atteso 1>"]
+    },
+    "Verbale_Comitato_Rischi_2026-08-03.docx": {
+      "category": "Governance",
+      "expected_insights": ["<insight atteso 1>"]
+    }
+  },
+  "anomalies": [
+    {"id": "A1", "type": "incongruenza_numerica", "description": "<descrizione dalla chiave>", "documents": []},
+    {"id": "A2", "type": "non_conformita", "description": "<descrizione dalla chiave>", "documents": []},
+    {"id": "A3", "type": "non_conformita", "description": "<descrizione dalla chiave>", "documents": []},
+    {"id": "A4", "type": "delibera_senza_seguito", "description": "<descrizione dalla chiave>", "documents": []},
+    {"id": "A5", "type": "rischio_sottovalutato", "description": "<descrizione dalla chiave>", "documents": []}
+  ],
+  "expected_themes": {
+    "Relazioni con i clienti": ["Email_Thread_Cliente_Reclamo.eml"]
+  }
+}

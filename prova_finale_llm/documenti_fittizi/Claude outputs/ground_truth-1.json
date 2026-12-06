@@ -1,0 +1,24 @@
+{
+  "documents": {
+    "Audit_Interno_Compliance_2026.pdf": {"category": "Compliance", "expected_insights": ["<dalla tua chiave>"]},
+    "Circolare_Regolatoria_AML_2026.pdf": {"category": "Compliance", "expected_insights": ["<dalla tua chiave>"]},
+    "Email_CFO_Scostamento_Budget.eml": {"category": "Performance Finanziaria", "expected_insights": ["<dalla tua chiave>"]},
+    "Email_Compliance_Scadenza_AML.eml": {"category": "Compliance", "expected_insights": ["<dalla tua chiave>"]},
+    "Email_Thread_Cliente_Reclamo.eml": {"category": "Relazioni con i clienti", "expected_insights": ["<dalla tua chiave>"]},
+    "Piano_Strategico_2026-2028.pdf": {"category": "Strategia Aziendale", "expected_insights": ["<dalla tua chiave>"]},
+    "Policy_Protezione_Dati_GDPR_v3.docx": {"category": "Compliance", "expected_insights": ["<dalla tua chiave>"]},
+    "Report_Finanziario_Q2_2026.pdf": {"category": "Performance Finanziaria", "expected_insights": ["<dalla tua chiave>"]},
+    "Verbale_CdA_2026-07-15.docx": {"category": "Governance", "expected_insights": ["<dalla tua chiave>"]},
+    "Verbale_Comitato_Rischi_2026-08-03.docx": {"category": "Governance", "expected_insights": ["<dalla tua chiave>"]}
+  },
+  "anomalies": [
+    {"id": "A1", "description": "<incongruenza numerica, dalla tua chiave>"},
+    {"id": "A2", "description": "<prima non conformità>"},
+    {"id": "A3", "description": "<seconda non conformità>"},
+    {"id": "A4", "description": "<delibera mai ripresa>"},
+    {"id": "A5", "description": "<rischio strategico accennato>"}
+  ],
+  "expected_themes": {
+    "Relazioni Con I Clienti": ["Email_Thread_Cliente_Reclamo.eml"]
+  }
+}
