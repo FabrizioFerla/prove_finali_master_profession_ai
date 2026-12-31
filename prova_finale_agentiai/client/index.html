@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <main>
+        <!-- Colonna sinistra: form e lista delle segnalazioni -->
+        <div class="card">
+            <div class="chat-header">Segnalazioni</div>
+            <form class="ricerca-form">
+                <label for="annno">Anno</label>
+                <input id="anno" name="anno">
+
+                <label for="kpi">KPI</label>
+                <input id="kpi" name="kpi" type="text">
+
+                <button type="submit" class="send-button">Invia</button>
+            </form>
+            <p class="ricerca-stato" role="status"></p>
+            <ul class="ricerca-lista"></ul>
+        </div>
+
+        <!-- Colonna centrale: chat -->
+        <div class="card">
+            <div class="chat-header">Chat</div>
+            <div class="chat-window">
+                <ul class="message-list"></ul>
+            </div>
+            <div class="chat-input">
+                <input type="text" class="message-input" placeholder="Type your message here">
+                <button class="send-button">Send</button>
+            </div>
+        </div>
+
+        <!-- Colonna destra: kpi -->
+        <section class="card">
+        <div class="chat-header risultati-header">
+            <span>KPI</span>
+            <button type="button" class="risultati-aggiorna">Aggiorna</button>
+        </div>
+            <p class="risultati-stato"></p>
+            <ul class="risultati-lista"></ul>
+        </section>
+    </main>
+
+</body>
+</html>

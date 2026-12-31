@@ -1,0 +1,886 @@
+{
+  "kpi": [
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "liquidita",
+      "valore": 3100.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "liquidita",
+      "valore": 7800.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "debiti_lungo",
+      "valore": 26500.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "debiti_lungo",
+      "valore": 27800.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "debiti_breve",
+      "valore": 9800.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "debiti_breve",
+      "valore": 5900.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "ricavi",
+      "valore": 84200.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "ricavi",
+      "valore": 80950.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "ebitda",
+      "valore": 9100.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "ebitda",
+      "valore": 10600.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "oneri_finanziari",
+      "valore": -2900.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "oneri_finanziari",
+      "valore": -2100.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "ricavi",
+      "valore": 84200.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "ricavi",
+      "valore": 80950.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "ebitda",
+      "valore": 10200.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "ebitda",
+      "valore": 10600.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "ricavi",
+      "valore": 84200.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2024,
+      "kpi": "ricavi",
+      "valore": 80950.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "ebitda",
+      "valore": 10200.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2024,
+      "kpi": "ebitda",
+      "valore": 10600.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "pfn",
+      "valore": 29700.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2024,
+      "kpi": "pfn",
+      "valore": 25900.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "valore": 2.91,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2024,
+      "kpi": "pfn_ebitda",
+      "valore": 2.44,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2026,
+      "kpi": "pfn",
+      "valore": 7400.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_3"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2026,
+      "kpi": "oneri_finanziari",
+      "valore": 5600.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_3"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2026,
+      "kpi": "copertura_oneri",
+      "valore": 1.52,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_3"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "valore": 12.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, testo: \"i ricavi delle vendite hanno registrato una crescita del 12% rispetto all'anno precedente\""
+      ]
+    },
+    {
+      "documento": "03_Relazione_di_revisione_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "valore": 3.65,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf, pag. 1, testo: \"Al 31 dicembre 2025 il rapporto tra posizione finanziaria netta ed EBITDA, calcolato secondo le definizioni contrattuali\""
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2026,
+      "kpi": "debiti_breve",
+      "valore": 3500.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, testo: \"il rinnovo per 12 mesi della linea revolving di 3.500 migliaia di euro in scadenza il 30 giugno 2026.\""
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "copertura_oneri",
+      "valore": 1.3,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, testo: \"Il DSCR prospettico, superiore alla soglia interna di 1,30x, conferma la sostenibilità del nuovo indebitamento.\""
+      ]
+    },
+    {
+      "documento": "05_Verbale_Comitato_Rischi_18-03-2026.pdf",
+      "anno": 2026,
+      "kpi": "debiti_breve",
+      "valore": 3500.0,
+      "calcolo": "letto dal documento",
+      "fonti": [
+        "05_Verbale_Comitato_Rischi_18-03-2026.pdf, pag. 1, testo: \"rinnovo della linea revolving di 3.500 migliaia di euro\""
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "pfn",
+      "valore": 25900.0,
+      "calcolo": "debiti_lungo + debiti_breve - liquidita = 27800.0 + 5900.0 - 7800.0 = 25900.0",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "pfn_ebitda",
+      "valore": 2.4434,
+      "calcolo": "pfn / ebitda = 25900.0 / 10600.0 = 2.44",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2024,
+      "kpi": "copertura_oneri",
+      "valore": 5.0476,
+      "calcolo": "ebitda / |oneri_finanziari| = 10600.0 / |-2100.0| = 5.05",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "pfn",
+      "valore": 33200.0,
+      "calcolo": "debiti_lungo + debiti_breve - liquidita = 26500.0 + 9800.0 - 3100.0 = 33200.0",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "valore": 3.6484,
+      "calcolo": "pfn / ebitda = 33200.0 / 9100.0 = 3.65",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "valore": 4.0148,
+      "calcolo": "(ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "01_Bilancio_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "copertura_oneri",
+      "valore": 3.1379,
+      "calcolo": "ebitda / |oneri_finanziari| = 9100.0 / |-2900.0| = 3.14",
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "documento": "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "valore": 4.0148,
+      "calcolo": "(ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01",
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2024,
+      "kpi": "pfn_ebitda",
+      "valore": 2.4434,
+      "calcolo": "pfn / ebitda = 25900.0 / 10600.0 = 2.44",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "valore": 2.9118,
+      "calcolo": "pfn / ebitda = 29700.0 / 10200.0 = 2.91",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "documento": "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "valore": 4.0148,
+      "calcolo": "(ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01",
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    }
+  ],
+  "segnalazioni": [
+    {
+      "id": "S001",
+      "tipo": "quadratura",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "'Totale attivo circolante' (colonna 31/12/2025) indica 46900.0, ma la somma delle voci è 47400.0 (differenza -500.0)",
+      "anno": 2025,
+      "kpi": null,
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "id": "S002",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf"
+      ],
+      "descrizione": "ebitda ha valori diversi -> 01_Bilancio_2025_Ferrolux.pdf: 9100.0; 02_Relazione_sulla_gestione_2025_Ferrolux.pdf: 10200.0; 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf: 10200.0",
+      "anno": 2025,
+      "kpi": "ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "id": "S003",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "pfn_ebitda ha valori diversi -> 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf: 2.91; 03_Relazione_di_revisione_2025_Ferrolux.pdf: 3.65",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2",
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf, pag. 1, testo: \"Al 31 dicembre 2025 il rapporto tra posizione finanziaria netta ed EBITDA, calcolato secondo le definizioni contrattuali\""
+      ]
+    },
+    {
+      "id": "S004",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "debiti_breve ha valori diversi nello stesso documento -> 9800.0 ('Debiti verso banche entro 12 mesi'); 18300.0 ('Debiti verso fornitori'); 3700.0 ('Finanziamento in pool - quota entro 12 mesi'); 3500.0 ('Linea revolving'); 2600.0 ('Scoperti di conto corrente'); 36300.0 ('Totale debiti verso banche')",
+      "anno": 2025,
+      "kpi": "debiti_breve",
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2"
+      ]
+    },
+    {
+      "id": "S005",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "debiti_breve ha valori diversi nello stesso documento -> 5900.0 ('Debiti verso banche entro 12 mesi'); 18400.0 ('Debiti verso fornitori'); 3400.0 ('Finanziamento in pool - quota entro 12 mesi'); 1500.0 ('Linea revolving'); 1000.0 ('Scoperti di conto corrente'); 33700.0 ('Totale debiti verso banche')",
+      "anno": 2024,
+      "kpi": "debiti_breve",
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_2"
+      ]
+    },
+    {
+      "id": "S006",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "ricavi ha valori diversi nello stesso documento -> 84200.0 ('Ricavi delle vendite'); 1150.0 ('Altri ricavi e proventi')",
+      "anno": 2025,
+      "kpi": "ricavi",
+      "pagina": 2,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S007",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "ricavi ha valori diversi nello stesso documento -> 80950.0 ('Ricavi delle vendite'); 980.0 ('Altri ricavi e proventi')",
+      "anno": 2024,
+      "kpi": "ricavi",
+      "pagina": 2,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S008",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "ebitda ha valori diversi nello stesso documento -> 10200.0 ('EBITDA'); 12.1 ('EBITDA margin'); 10.2 ('EBITDA')",
+      "anno": 2025,
+      "kpi": "ebitda",
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, testo: \"l'EBITDA si attesta a 10,2 milioni di euro\""
+      ]
+    },
+    {
+      "id": "S009",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "ebitda ha valori diversi nello stesso documento -> 10600.0 ('EBITDA'); 13.1 ('EBITDA margin')",
+      "anno": 2024,
+      "kpi": "ebitda",
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "id": "S010",
+      "tipo": "incoerenza_interna",
+      "origine": "codice",
+      "documenti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf"
+      ],
+      "descrizione": "pfn_ebitda ha valori diversi nello stesso documento -> 2.91 ('PFN / EBITDA'); 3.5 ('Rapporto PFN/EBITDA')",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": 1,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, testo: \"Il rapporto PFN/EBITDA risulta pertanto entro il limite contrattuale di 3,50x e il covenant si considera rispettato.\""
+      ]
+    },
+    {
+      "id": "S011",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "pfn dichiarato 29700.0 in 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, ricalcolato dai dati di 01_Bilancio_2025_Ferrolux.pdf: 33200.0 (debiti_lungo + debiti_breve - liquidita = 26500.0 + 9800.0 - 3100.0 = 33200.0)",
+      "anno": 2025,
+      "kpi": "pfn",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "id": "S012",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "pfn_ebitda dichiarato 2.91 in 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, ricalcolato dai dati di 01_Bilancio_2025_Ferrolux.pdf: 3.65 (pfn / ebitda = 33200.0 / 9100.0 = 3.65)",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S013",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "crescita_ricavi dichiarato 12.0 in 02_Relazione_sulla_gestione_2025_Ferrolux.pdf, ricalcolato dai dati di 01_Bilancio_2025_Ferrolux.pdf: 4.01 ((ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01)",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, testo: \"i ricavi delle vendite hanno registrato una crescita del 12% rispetto all'anno precedente\"",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S014",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf",
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "copertura_oneri dichiarato 1.3 in 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, ricalcolato dai dati di 01_Bilancio_2025_Ferrolux.pdf: 3.14 (ebitda / |oneri_finanziari| = 9100.0 / |-2900.0| = 3.14)",
+      "anno": 2025,
+      "kpi": "copertura_oneri",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, testo: \"Il DSCR prospettico, superiore alla soglia interna di 1,30x, conferma la sostenibilità del nuovo indebitamento.\"",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S015",
+      "tipo": "calcolo_errato",
+      "origine": "codice",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "crescita_ricavi dichiarato 12.0 in 02_Relazione_sulla_gestione_2025_Ferrolux.pdf, ricalcolato dai dati di 02_Relazione_sulla_gestione_2025_Ferrolux.pdf: 4.01 ((ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01)",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, testo: \"i ricavi delle vendite hanno registrato una crescita del 12% rispetto all'anno precedente\"",
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, tabella 02_Relazione_sulla_gestione_2025_Ferrolux_page_1_table_0"
+      ]
+    },
+    {
+      "id": "S016",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf"
+      ],
+      "descrizione": "pfn_ebitda dichiarato 3.65 in 03_Relazione_di_revisione_2025_Ferrolux.pdf, ricalcolato dai dati di 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf: 2.91 (pfn / ebitda = 29700.0 / 10200.0 = 2.91)",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf, pag. 1, testo: \"Al 31 dicembre 2025 il rapporto tra posizione finanziaria netta ed EBITDA, calcolato secondo le definizioni contrattuali\"",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "id": "S017",
+      "tipo": "incoerenza_documenti",
+      "origine": "codice",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf"
+      ],
+      "descrizione": "crescita_ricavi dichiarato 12.0 in 02_Relazione_sulla_gestione_2025_Ferrolux.pdf, ricalcolato dai dati di 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf: 4.01 ((ricavi / ricavi anno precedente - 1) * 100 = (84200.0 / 80950.0 - 1) * 100 = 4.01)",
+      "anno": 2025,
+      "kpi": "crescita_ricavi",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf, pag. 1, testo: \"i ricavi delle vendite hanno registrato una crescita del 12% rispetto all'anno precedente\"",
+        "04_Memo_di_credito_Ferrolux_Banca_del_Promontorio.pdf, pag. 1, tabella 04_Memo_di_credito_Ferrolux_Banca_del_Promontorio_page_1_table_2"
+      ]
+    },
+    {
+      "id": "S018",
+      "tipo": "covenant",
+      "origine": "codice",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "PFN/EBITDA = 3.65x supera la soglia di 3.5x (pfn / ebitda = 33200.0 / 9100.0 = 3.65)",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 1, tabella 01_Bilancio_2025_Ferrolux_page_1_table_0",
+        "01_Bilancio_2025_Ferrolux.pdf, pag. 2, tabella 01_Bilancio_2025_Ferrolux_page_2_table_1"
+      ]
+    },
+    {
+      "id": "S019",
+      "tipo": "covenant",
+      "origine": "codice",
+      "documenti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "PFN/EBITDA = 3.65x supera la soglia di 3.5x",
+      "anno": 2025,
+      "kpi": "pfn_ebitda",
+      "pagina": null,
+      "frase": null,
+      "verificata": true,
+      "fonti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf, pag. 1, testo: \"Al 31 dicembre 2025 il rapporto tra posizione finanziaria netta ed EBITDA, calcolato secondo le definizioni contrattuali\""
+      ]
+    },
+    {
+      "id": "S020",
+      "tipo": "dichiarazione_non_supportata",
+      "origine": "llm",
+      "documenti": [
+        "01_Bilancio_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "Il calcolo della Posizione finanziaria netta (33.200) diviso EBITDA (9.100) fornisce un rapporto di circa 3,65, superiore al limite di 3,50x, quindi l'affermazione che il covenant è rispettato non è supportata dai dati.",
+      "anno": null,
+      "kpi": null,
+      "pagina": 2,
+      "frase": "Il contratto di finanziamento in pool prevede il rispetto, su base annuale, del parametro Posizione finanziaria netta / EBITDA non superiore a 3,50x. Al 31 dicembre 2025 il covenant risulta rispettato.",
+      "verificata": true,
+      "fonti": []
+    },
+    {
+      "id": "S021",
+      "tipo": "dichiarazione_non_supportata",
+      "origine": "llm",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "I dati di bilancio mostrano ricavi 84.200 migliaia nel 2025 e 80.950 migliaia nel 2024, corrispondenti a una crescita del 4,14%, non del 12% indicato.",
+      "anno": null,
+      "kpi": null,
+      "pagina": 1,
+      "frase": "Nel corso dell'esercizio i ricavi delle vendite hanno registrato una crescita del 12% rispetto all'anno precedente, trainati dall'acquisizione di nuove commesse nel settore delle macchine agricole e dal consolidamento del rapporto con il principale cliente automotive.",
+      "verificata": true,
+      "fonti": []
+    },
+    {
+      "id": "S022",
+      "tipo": "incoerenza_interna",
+      "origine": "llm",
+      "documenti": [
+        "02_Relazione_sulla_gestione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "Il margine EBITDA è passato dal 13,1% nel 2024 al 12,1% nel 2025, indicando una diminuzione significativa e non una condizione \"sostanzialmente in linea\".",
+      "anno": null,
+      "kpi": null,
+      "pagina": 1,
+      "frase": "l'EBITDA si attesta a 10,2 milioni di euro, con un margine sui ricavi sostanzialmente in linea con l'esercizio precedente",
+      "verificata": true,
+      "fonti": []
+    },
+    {
+      "id": "S023",
+      "tipo": "incoerenza_interna",
+      "origine": "llm",
+      "documenti": [
+        "03_Relazione_di_revisione_2025_Ferrolux.pdf"
+      ],
+      "descrizione": "Il giudizio fa riferimento al 31 dicembre 2024, mentre il bilancio oggetto della revisione è quello al 31 dicembre 2025, creando un'incoerenza interna tra le date riportate.",
+      "anno": null,
+      "kpi": null,
+      "pagina": 1,
+      "frase": "A nostro giudizio, il bilancio d'esercizio fornisce una rappresentazione veritiera e corretta della situazione patrimoniale e finanziaria della Società al 31 dicembre 2024 e del risultato economico per l'esercizio chiuso a tale data, in conformità alle norme italiane che ne disciplinano i criteri di redazione.",
+      "verificata": true,
+      "fonti": []
+    }
+  ],
+  "abbinamenti": {
+    "Altri ricavi e proventi": "ricavi",
+    "Crescita ricavi vendite": "crescita_ricavi",
+    "DSCR": "copertura_oneri",
+    "DSCR prospettico": "copertura_oneri",
+    "Debiti verso banche entro 12 mesi": "debiti_breve",
+    "Debiti verso banche oltre 12 mesi": "debiti_lungo",
+    "Debiti verso fornitori": "debiti_breve",
+    "Disponibilità liquide": "liquidita",
+    "EBITDA": "ebitda",
+    "EBITDA margin": "ebitda",
+    "Finanziamento in pool - quota entro 12 mesi": "debiti_breve",
+    "Finanziamento in pool - quota oltre 12 mesi": "debiti_lungo",
+    "Finanziamento pool in scadenza entro 12 mesi": "debiti_breve",
+    "Finanziamento revolving": "debiti_breve",
+    "Flussi di cassa disponibili per il servizio del debito": "pfn",
+    "Linea revolving": "debiti_breve",
+    "Oneri finanziari netti": "oneri_finanziari",
+    "PFN / EBITDA": "pfn_ebitda",
+    "Posizione finanziaria netta": "pfn",
+    "Rapporto PFN/EBITDA": "pfn_ebitda",
+    "Ricavi": "ricavi",
+    "Ricavi delle vendite": "ricavi",
+    "Scoperti di conto corrente": "debiti_breve",
+    "Servizio del debito": "oneri_finanziari",
+    "Totale debiti verso banche": "debiti_breve",
+    "rapporto posizione finanziaria netta/EBITDA": "pfn_ebitda"
+  }
+}

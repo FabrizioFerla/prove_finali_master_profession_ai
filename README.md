@@ -19,3 +19,4 @@ Ogni progetto è documentato nel proprio file: lì trovi l'obiettivo, i passaggi
 | 6 | Sviluppo di REST API per ML | [Prova_finale_modulo_Sviluppo_di_REST_API_ML/](Prova_finale_modulo_Sviluppo_di_REST_API_ML) | Progetto (cartella) |
 | 7 | Transformers | [prova_finale_transformes.py](prova_finale_transformes.py) | Script Python |
 | 8 | LLM | [prova_finale_llm/](prova_finale_llm) | Progetto (cartella) |
+| 9 | LLM | [prova_finale_agentiai/](prova_finale_agentiai) | Progetto (cartella) |

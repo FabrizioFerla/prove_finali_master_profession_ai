@@ -1,0 +1,15 @@
+chromadb
+docling
+langchain-openai
+langchain-text-splitters
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-retrievers-bm25
+llama-index-vector-stores-chroma
+python-dotenv
+tiktoken
+fastapi
+uvicorn
+nest-asyncio
+pydantic
+httpx
